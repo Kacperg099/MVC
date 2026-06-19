@@ -213,3 +213,8 @@ __marimo__/
 *.db
 *.db-shm
 *.db-wal
+
+.venv/
+Projekt/library_project/venv/
+Projekt/library_project/db.sqlite3
+Projekt/library_project/__pycache__/
